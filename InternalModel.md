@@ -37,3 +37,14 @@ In this project, the path in standard `Mailbox` will be used as the path to the 
 Example: imap://example.com:port/imap-options
 
 Mail folder inside the mailbox storage wil be passed as a second argument, and will start with `/`. It will always be converted to UTF-8.
+
+### Processing model
+
+All processing is done sequentially :
+ - The source is open
+ - Folders are read one after the other
+ - Mails in the current folder are read one after the other
+ - Transformations on folder and mail are applied one after the other
+ - The resulting mail is written to the target in its associated folder
+
+You can define a callback for each source folder and for each source mail.
