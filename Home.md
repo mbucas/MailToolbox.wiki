@@ -1,9 +1,9 @@
-# Usage
+### Usage
  - [[Installation|Installation]]
  - [[User interface usage|UserInterfaceUsage]]
  - [[Command line usage|CommandLineUsage]]
 
-# Storage details
+### Storage details
  - [[Maildir|Maildir]]
  - [[Mbox / Thunderbird|MboxThunderbird]]
  - [[IMAP4|IMAP4]]
@@ -14,7 +14,7 @@
  - [[Special Sources|SpecialSources]]
  - [[Special Targets|SpecialTargets]]
 
-# Transformations details
+### Transformations details
  - [[Transformations on folders|TransformationsOnFolders]]
  - [[Transformations on email addresses|TransformationsOnEmailAddresses]]
  - [[Transformations on other headers|TransformationsOnOtherHeaders]]
@@ -22,7 +22,7 @@
  - [[Transformations on content|TransformationsOnContent]]
  - [[Transformations on attached documents|TransformationsOnAttachedDocuments]]
 
-# Developer informations
+### Developer informations
  - [[Internal model|InternalModel]]
  - [[Engine performance|EnginePerformance]]
  - [[Know limits|KnowLimits]]
